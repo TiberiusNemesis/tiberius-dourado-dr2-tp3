@@ -1,0 +1,10 @@
+[Unit]
+Description=TP3 disposable demonstration service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/sleep infinity
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
